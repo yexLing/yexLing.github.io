@@ -523,17 +523,18 @@ section { margin: 3.25rem 0; }
   text-decoration: none;
 }
 
+.product-actions .store-badge,
 .store-badge {
+  gap: 0.5rem;
   background: var(--text);
   color: var(--bg);
   border-color: var(--text);
   font-weight: 700;
 }
 
-.store-badge-disabled {
-  opacity: 0.72;
-  cursor: default;
-}
+.store-badge svg { flex-shrink: 0; }
+.store-badge:hover { border-color: var(--seal); text-decoration: none; }
+.store-badge:focus-visible { outline: 2px solid var(--seal); outline-offset: 3px; }
 
 .product-shot {
   margin: 0;

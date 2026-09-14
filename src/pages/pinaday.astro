@@ -1,8 +1,10 @@
 ---
 import Base from '../layouts/Base.astro';
+import { ExternalLink } from '@lucide/astro';
 
 const supportEmail = 'xuluthebest@gmail.com';
-const storeLabel = 'Mac App Store link coming soon';
+const storeUrl = 'https://apps.apple.com/cn/app/pinaday/id6787316996?l=en-GB&mt=12';
+const storeLabel = 'Download on the Mac App Store';
 const title = 'Pinaday · One note for every day';
 const description = 'Pinaday is a calm, local-first daily notes app for macOS with Markdown, tasks, images, search, and optional iCloud sync.';
 
@@ -37,7 +39,7 @@ const features = [
       <h1>One note for every day.</h1>
       <p class="product-lede">Capture plans, tasks, images, and the moments worth remembering in a simple daily note that is always close by.</p>
       <div class="product-actions">
-        <span class="store-badge store-badge-disabled" aria-label={storeLabel}>{storeLabel}</span>
+        <a class="store-badge" href={storeUrl} target="_blank" rel="noopener noreferrer" title="Open Pinaday in the Mac App Store (new tab)">{storeLabel}<ExternalLink size={16} aria-hidden="true" /></a>
         <a href="/pinaday/support">Support</a>
         <a href="/pinaday/privacy">Privacy</a>
       </div>
@@ -110,8 +112,8 @@ const features = [
     </div>
     <div class="detail-panel">
       <h2>Availability</h2>
-      <p>Pinaday will be distributed through the Mac App Store. The public listing URL is not final yet.</p>
-      <span class="store-badge store-badge-disabled" aria-label={storeLabel}>{storeLabel}</span>
+      <p>Pinaday is now available on the Mac App Store.</p>
+      <a class="store-badge" href={storeUrl} target="_blank" rel="noopener noreferrer" title="Open Pinaday in the Mac App Store (new tab)">{storeLabel}<ExternalLink size={16} aria-hidden="true" /></a>
     </div>
     <div class="detail-panel">
       <h2>Support</h2>
