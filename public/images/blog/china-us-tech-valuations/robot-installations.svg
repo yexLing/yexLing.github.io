@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="490" viewBox="0 0 680 490" role="img" aria-labelledby="title desc">
+<title id="title">中美工业机器人新增安装量</title><desc id="desc">2025 年中国新增安装 354226 台工业机器人，美国 38428 台。按安装地统计。</desc>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;fill:#242728;font-size:24px;letter-spacing:0}.muted{fill:#5d656a}.title{font-size:30px;font-weight:650}.small{font-size:21px}.strong{font-weight:650}.number{font-size:34px;font-weight:650}</style>
+<rect width="680" height="490" fill="#fafbfc"/>
+<text x="28" y="48" class="title">中美工业机器人新增安装量</text><text x="28" y="86" class="muted small">2025 年 · 按安装地区统计</text><text x="28" y="150" class="strong">中国</text><text x="650" y="150" text-anchor="end" class="strong">354,226 台</text><rect x="28" y="172" width="624" height="28" fill="#a44332"/><text x="28" y="262" class="strong">美国</text><text x="650" y="262" text-anchor="end" class="strong">38,428 台</text><rect x="28" y="284" width="67.69427427687408" height="28" fill="#236f91"/><path d="M28 353H652" stroke="#d5dde2"/><text x="28" y="394" class="muted small">在中国工厂安装的进口设备也计入中国。</text><text x="28" y="426" class="muted small">统计涵盖各类工业机器人，未单列人形机器人。</text><text x="28" y="458" class="muted small">来源  IFR《World Robotics 2026》执行摘要</text>
+</svg>

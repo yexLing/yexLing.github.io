@@ -19,6 +19,8 @@ export async function getStaticPaths() {
 
 const { post } = Astro.props;
 const locale = (post.data.locale ?? 'en') as 'en' | 'zh';
+const translationSlug = `${locale === 'zh' ? 'en' : 'zh'}/${post.slug.split('/').slice(1).join('/')}`;
+const hasTranslation = (await getCollection('blog', ({ slug, data }) => slug === translationSlug && !data.draft)).length > 0;
 const { Content, headings } = await post.render();
 const hasRefs = post.body.includes('<li id="ref-1"');
 const tocItems = headings
@@ -43,7 +45,13 @@ const base = import.meta.env.BASE_URL;
 const lBase = locale === "zh" ? "/zh" : "";
 ---
 
-<Base title={`${post.data.title} · ${t(locale, 'site.brand')}`} description={post.data.description}>
+<Base
+  title={`${post.data.title} · ${t(locale, 'site.brand')}`}
+  description={post.data.description}
+  canonicalPath={`${Astro.url.pathname.replace(/\/$/, '')}/`}
+  showLanguageSwitcher={hasTranslation}
+  showAlternates={hasTranslation}
+>
   <article class="hero">
     <h1>{post.data.title}</h1>
     <p class="meta">{formatDate(locale, post.data.pubDate)}</p>

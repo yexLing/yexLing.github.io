@@ -16,6 +16,7 @@ const {
   ogType = 'website',
   showLanguageSwitcher = true,
   showAlternates = true,
+  canonicalPath,
 } = Astro.props;
 
 // ── Nav ──
@@ -38,7 +39,7 @@ for (const l of locales) {
     break;
   }
 }
-const canonicalUrl = new URL(cleanPath, Astro.site).href;
+const canonicalUrl = new URL(canonicalPath ?? cleanPath, Astro.site).href;
 const enUrl = new URL(cleanPath, Astro.site).href;
 const zhUrl = new URL(`/zh${cleanPath}`, Astro.site).href;
 const isZh = locale === 'zh';

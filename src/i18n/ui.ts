@@ -43,7 +43,7 @@ const dateFmt: Record<Locale, Intl.DateTimeFormatOptions> = {
 };
 export function formatDate(locale: Locale, date: Date): string {
   const l = locale === 'zh' ? 'zh-CN' : 'en-US';
-  return date.toLocaleDateString(l, dateFmt[locale] ?? dateFmt.en);
+  return date.toLocaleDateString(l, { ...(dateFmt[locale] ?? dateFmt.en), timeZone: 'UTC' });
 }
 
 // ── Compute the equivalent URL in the other locale ──

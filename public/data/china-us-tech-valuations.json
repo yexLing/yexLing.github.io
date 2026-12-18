@@ -1,0 +1,1317 @@
+{
+  "verifiedOn": "2026-09-18",
+  "methodology": {
+    "framework": {
+      "establishedTech": 5,
+      "independentLLM": 5,
+      "emergingRobotics": 5
+    },
+    "ranking": "Use five companies per region in all three categories. Re-select the largest five observed company equity values in the disclosed candidate universe at each snapshot. Not an exhaustive national census or a fixed portfolio. Unresolved candidates and censored prices must be shown; a sample mean is not automatically the true national Top-5 mean.",
+    "statistics": "Arithmetic mean = sum of five values / 5. Also show the median of the same five records. Missing prices are never zero and fewer than five observations never produce a Top-5 mean. Disclosed floors and unresolved higher-ranking candidates yield lower-bound statistics, never an exact cross-country ratio.",
+    "regions": "US-headquartered and mainland-China-headquartered businesses, including offshore listings; no Taiwan-headquartered companies in either group.",
+    "establishedScope": "Internet, software/cloud, digital hardware, semiconductors, EVs and batteries. Excludes finance, telecom operators, traditional appliances and companies without usable equity prices. Huawei and Ant are excluded. Sector labels are analytical conventions.",
+    "privatePrices": "Carry the latest documented financing, acquisition, completed secondary transaction or documented buyback reference. A carried price is stale, not a fresh year-end appraisal. Announced buyback offers are separately labelled. Proposed investor share sales and IPO targets are excluded.",
+    "missing": "null means an observation is not available in this dataset, never zero. Historical LLM and robotics aggregates are not estimated where comparable observations or membership are unresolved.",
+    "currentSnapshot": "2026-09-18; delayed source quotes, not a synchronized official close. Historical public values are year-end USD figures from the same provider.",
+    "fx": {
+      "date": "2026-09-18",
+      "cnyPerUsd": 6.6973,
+      "basis": "16:30 onshore close; current CNY-denominated LLM/robotics observations and constant-currency Unitree illustrative trajectory, not historical spot FX",
+      "source": "https://finance.caixin.com/2026-09-18/102486250.html"
+    }
+  },
+  "comparisonTrajectories": {
+    "start": "2023-12-31",
+    "end": "2026-09-18",
+    "basis": "Six named company examples selected for documented price history; not historical Top-N means, representative national baskets or investment returns. Equal calendar-time and log-USD scales. Join disclosed observations only, without interpolation, extrapolation or fabricated annual prices.",
+    "marketCompanies": [
+      "NVIDIA",
+      "Tencent"
+    ],
+    "llmCompanies": [
+      "OpenAI",
+      "Kimi"
+    ],
+    "robotCompanies": [
+      {
+        "name": "Figure",
+        "group": "US",
+        "events": [
+          {
+            "date": "2024-02-29",
+            "value": 2.6,
+            "kind": "funding",
+            "basis": "announced Series B post-money",
+            "source": "https://www.prnewswire.com/news-releases/figure-raises-675m-at-2-6b-valuation-and-signs-collaboration-agreement-with-openai-302074897.html"
+          },
+          {
+            "date": "2025-09-16",
+            "value": 39,
+            "kind": "funding",
+            "basis": "announced Series C post-money; committed capital",
+            "source": "https://www.figure.ai/news/series-c"
+          }
+        ]
+      },
+      {
+        "name": "宇树",
+        "group": "CN",
+        "events": [
+          {
+            "date": "2024-09",
+            "valueCny": 3.785,
+            "kind": "funding",
+            "basis": "September B3 post-money; month precision",
+            "source": "https://pdf.dfcfw.com/pdf/H2_AN202603201820669961_1.pdf",
+            "sourcePage": 223
+          },
+          {
+            "date": "2025-06",
+            "valueCny": 12.7,
+            "kind": "funding",
+            "basis": "June post-money reported by China Securities Journal from prospectus; month precision",
+            "source": "https://jnzstatic.cs.com.cn/zzb/htmlInfo/4455228eea04fe44e8e8dbce234b74e5.html"
+          },
+          {
+            "date": "2026-08-19",
+            "valueCny": 60.993,
+            "kind": "ipo",
+            "basis": "IPO offering equity valuation; same day as first trading close",
+            "source": "https://stock.stockstar.com/notice/SN2026081800000862.shtml"
+          },
+          {
+            "date": "2026-08-19",
+            "valueCny": 341.8,
+            "kind": "market",
+            "basis": "first trading day close, not intraday high",
+            "source": "https://www.bjnews.com.cn/detail/1789744085129315.html"
+          },
+          {
+            "date": "2026-09-18",
+            "valueCny": 208.3,
+            "kind": "market",
+            "basis": "closing market cap",
+            "source": "https://www.bjnews.com.cn/detail/1789744085129315.html"
+          }
+        ]
+      }
+    ],
+    "datePrecision": "Events published to month precision are placed at the month's midpoint solely for plotting; their source date remains YYYY-MM.",
+    "currency": "USD billions; all Unitree RMB prices divided by 6.6973 for a constant-currency comparison. This is not a contemporaneous USD transaction price."
+  },
+  "historicalMarketCaps": {
+    "unit": "USD billion",
+    "basis": "CompaniesMarketCap year-end USD market-cap series; source rounding retained; not total shareholder return",
+    "scope": "Disclosed candidate pool, rolling regional Top 5. Historical private-company references are included with separate bases; not a fixed basket or all national technology assets.",
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "publicBasis": "year-end market cap; last column is 2026-09-18 source snapshot",
+    "companies": [
+      {
+        "name": "Apple",
+        "label": "苹果",
+        "group": "US",
+        "sector": "hardware",
+        "source": "https://companiesmarketcap.com/apple/marketcap/",
+        "values": [
+          608.96,
+          860.88,
+          746.07,
+          1287,
+          2255,
+          2901,
+          2066,
+          2994,
+          3766,
+          3997,
+          4905
+        ]
+      },
+      {
+        "name": "Microsoft",
+        "label": "微软",
+        "group": "US",
+        "sector": "platform",
+        "source": "https://companiesmarketcap.com/microsoft/marketcap/",
+        "values": [
+          483.16,
+          659.9,
+          780.36,
+          1200,
+          1681,
+          2522,
+          1787,
+          2794,
+          3200,
+          3625,
+          3666
+        ]
+      },
+      {
+        "name": "NVIDIA",
+        "label": "英伟达",
+        "group": "US",
+        "sector": "chips",
+        "source": "https://companiesmarketcap.com/nvidia/marketcap/",
+        "values": [
+          57.53,
+          117.26,
+          81.43,
+          144,
+          323.24,
+          735.27,
+          364.18,
+          1223,
+          3288,
+          4638,
+          5367
+        ]
+      },
+      {
+        "name": "Alphabet",
+        "label": "Alphabet",
+        "group": "US",
+        "sector": "platform",
+        "source": "https://companiesmarketcap.com/alphabet-google/marketcap/",
+        "values": [
+          539.06,
+          729.45,
+          723.55,
+          921.13,
+          1185,
+          1917,
+          1145,
+          1756,
+          2365,
+          3802,
+          4212
+        ]
+      },
+      {
+        "name": "Amazon",
+        "label": "亚马逊",
+        "group": "US",
+        "sector": "platform",
+        "source": "https://companiesmarketcap.com/amazon/marketcap/",
+        "values": [
+          356.31,
+          563.53,
+          737.46,
+          920.22,
+          1634,
+          1691,
+          856.94,
+          1570,
+          2352,
+          2485,
+          2736
+        ]
+      },
+      {
+        "name": "Meta",
+        "label": "Meta",
+        "group": "US",
+        "sector": "platform",
+        "source": "https://companiesmarketcap.com/meta-platforms/marketcap/",
+        "values": [
+          331.59,
+          512.75,
+          374.13,
+          585.37,
+          778.23,
+          921.93,
+          319.88,
+          909.62,
+          1514,
+          1671,
+          1696
+        ]
+      },
+      {
+        "name": "Tesla",
+        "label": "特斯拉",
+        "group": "US",
+        "sector": "mobility",
+        "source": "https://companiesmarketcap.com/tesla/marketcap/",
+        "values": [
+          34.42,
+          52.32,
+          57.44,
+          75.71,
+          668.9,
+          1061,
+          388.97,
+          789.89,
+          1385,
+          1580,
+          1438
+        ]
+      },
+      {
+        "name": "Tencent",
+        "label": "腾讯",
+        "group": "CN",
+        "sector": "platform",
+        "source": "https://companiesmarketcap.com/tencent/marketcap/",
+        "values": [
+          230,
+          493.31,
+          381.65,
+          460.66,
+          699.78,
+          562.84,
+          405.09,
+          358.92,
+          489.75,
+          705.58,
+          486.42
+        ]
+      },
+      {
+        "name": "Alibaba",
+        "label": "阿里巴巴",
+        "group": "CN",
+        "sector": "platform",
+        "source": "https://companiesmarketcap.com/alibaba/marketcap/",
+        "values": [
+          219.52,
+          442.42,
+          352.53,
+          570.94,
+          648.31,
+          330.67,
+          233.22,
+          198.56,
+          202.57,
+          363.25,
+          281.47
+        ]
+      },
+      {
+        "name": "Baidu",
+        "label": "百度",
+        "group": "CN",
+        "sector": "platform",
+        "source": "https://companiesmarketcap.com/baidu/marketcap/",
+        "values": [
+          57.03,
+          81.32,
+          55.4,
+          43.71,
+          73.75,
+          51.77,
+          39.52,
+          41.63,
+          30.3,
+          43.5,
+          30.67
+        ]
+      },
+      {
+        "name": "JD",
+        "label": "京东",
+        "group": "CN",
+        "sector": "platform",
+        "source": "https://companiesmarketcap.com/jingdong-mall/marketcap/",
+        "values": [
+          36.07,
+          59.41,
+          30.42,
+          51.73,
+          137.29,
+          109.62,
+          97.84,
+          45.33,
+          50.82,
+          39.25,
+          36.35
+        ]
+      },
+      {
+        "name": "NetEase",
+        "label": "网易",
+        "group": "CN",
+        "sector": "platform",
+        "source": "https://companiesmarketcap.com/netease/marketcap/",
+        "values": [
+          28.26,
+          45.31,
+          30.11,
+          39.59,
+          65.16,
+          67.76,
+          47.7,
+          60.77,
+          58.95,
+          88.8,
+          74.39
+        ]
+      },
+      {
+        "name": "Hikvision",
+        "label": "海康威视",
+        "group": "CN",
+        "sector": "hardware",
+        "source": "https://companiesmarketcap.com/hikvision/marketcap/",
+        "values": [
+          20.92,
+          55.1,
+          34.56,
+          43.79,
+          69.49,
+          76.65,
+          46.89,
+          45.64,
+          39.29,
+          39.01,
+          45.14
+        ]
+      },
+      {
+        "name": "PDD",
+        "label": "拼多多",
+        "group": "CN",
+        "sector": "platform",
+        "source": "https://companiesmarketcap.com/pinduoduo/marketcap/",
+        "values": [
+          null,
+          null,
+          24.99,
+          43.96,
+          217.88,
+          73.06,
+          103.11,
+          194.38,
+          135.33,
+          163.27,
+          112.3
+        ]
+      },
+      {
+        "name": "Meituan",
+        "label": "美团",
+        "group": "CN",
+        "sector": "platform",
+        "source": "https://companiesmarketcap.com/meituan-dianping/marketcap/",
+        "values": [
+          null,
+          null,
+          30.78,
+          75.99,
+          223.14,
+          177.34,
+          138.74,
+          65.83,
+          120.5,
+          81.1,
+          52.18
+        ]
+      },
+      {
+        "name": "Xiaomi",
+        "label": "小米",
+        "group": "CN",
+        "sector": "hardware",
+        "source": "https://companiesmarketcap.com/xiaomi/marketcap/",
+        "values": [
+          45,
+          45,
+          38.97,
+          33.18,
+          107.37,
+          60.52,
+          35.82,
+          50.72,
+          108.78,
+          133.3,
+          86.17
+        ],
+        "privateYears": [
+          2016,
+          2017
+        ],
+        "privateBasis": "Carry December 2014 completed funding valuation, not a new 2016/2017 mark",
+        "privateSource": "https://nz.news.yahoo.com/chinas-xiaomi-raises-1-1-083600223.html"
+      },
+      {
+        "name": "CATL",
+        "label": "宁德时代",
+        "group": "CN",
+        "sector": "mobility",
+        "source": "https://companiesmarketcap.com/catl/marketcap/",
+        "values": [
+          null,
+          null,
+          23.55,
+          33.63,
+          125.4,
+          215.08,
+          137.77,
+          101.19,
+          158.09,
+          245.08,
+          208.93
+        ]
+      },
+      {
+        "name": "BYD",
+        "label": "比亚迪",
+        "group": "CN",
+        "sector": "mobility",
+        "source": "https://companiesmarketcap.com/byd/marketcap/",
+        "values": [
+          17.78,
+          26.03,
+          19.28,
+          16.94,
+          78.03,
+          122.49,
+          93.89,
+          80.76,
+          109.73,
+          132.93,
+          114.93
+        ]
+      },
+      {
+        "name": "FII",
+        "label": "工业富联",
+        "group": "CN",
+        "sector": "hardware",
+        "source": "https://companiesmarketcap.com/foxconn-industrial-internet/marketcap/",
+        "values": [
+          null,
+          null,
+          33.19,
+          51.92,
+          41.7,
+          37.16,
+          26.13,
+          42.32,
+          61.55,
+          180.95,
+          186.08
+        ]
+      },
+      {
+      "name": "CXMT",
+        "label": "长鑫科技",
+        "group": "CN",
+        "sector": "chips",
+      "source": "https://finance.sina.com.cn/stock/aiassist/ggsp/2026-09-18/doc-inisftxc0267190.shtml",
+      "closingValueCny": 3770.283,
+      "historicalSource": "https://companiesmarketcap.com/cxmt/marketcap/",
+      "closingPriceCny": 55.54,
+      "date": "2026-09-18",
+      "basis": "reported closing total market cap in CNY divided by 6.6973 CNY/USD; replaces an inconsistent intraday provider snapshot",
+        "values": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          562.9556687023129
+        ]
+      },
+      {
+        "name": "ByteDance",
+        "label": "字节跳动",
+        "group": "CN",
+        "sector": "platform",
+        "source": "https://www.investing.com/news/stock-market-news/exclusivebytedance-valued-at-550-billion-in-proposed-share-sale-by-general-atlantic-sources-say-4523409",
+        "values": [
+          null,
+          null,
+          78,
+          78,
+          180,
+          180,
+          300,
+          268,
+          300,
+          480,
+          480
+        ],
+        "privateYears": [
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ],
+        "priceEvents": [
+          {
+            "date": "2018-10",
+            "value": 78,
+            "basis": "financing, retrospectively reported",
+            "source": "https://www.investing.com/news/stock-market-news/sequoia-and-kkr-lead-bytedance-funding-round-that-values-it-at-180-billion-sources-2366781"
+          },
+          {
+            "date": "2020-12",
+            "value": 180,
+            "basis": "financing; carried through 2021, excludes intra-year secondary peak",
+            "source": "https://www.investing.com/news/stock-market-news/sequoia-and-kkr-lead-bytedance-funding-round-that-values-it-at-180-billion-sources-2366781"
+          },
+          {
+            "date": "2022-09",
+            "value": 300,
+            "basis": "buyback reference",
+            "source": "https://www.investing.com/news/economy/bytedances-valuation-slumps-to-2235-billion-in-stock-buyback--the-information-3188428"
+          },
+          {
+            "date": "2023-12",
+            "value": 268,
+            "basis": "announced investor buyback offer, not a financing close",
+            "source": "https://www.investing.com/news/stock-market-news/bytedance-offers-investors-share-buyback-valued-at-268-billionsources-3250318"
+          },
+          {
+            "date": "2024-11",
+            "value": 300,
+            "basis": "announced buyback offer, not a financing close",
+            "source": "https://m.investing.com/news/economy-news/tiktok-parent-bytedances-valuation-hits-300-billion-amid-us-ban-uncertainty-wsj-reports-3726844"
+          },
+          {
+            "date": "2025-11",
+            "value": 480,
+            "basis": "reported completed secondary block sale",
+            "source": "https://www.investegate.co.uk/announcement/rns/worldsec-ld--wsl/annual-financial-report-year-end-31-december-2025-/9540086"
+          }
+        ],
+        "excludedObservation": {
+          "value": 550,
+          "date": "2026-02-25",
+          "reason": "Proposed General Atlantic share sale, completion not verified"
+        }
+      },
+      {
+        "name": "DiDi",
+        "label": "滴滴",
+        "group": "CN",
+        "sector": "platform",
+        "source": "https://www.scmp.com/business/article/3138683/chinese-ride-hailing-giant-didi-chuxing-plans-raise-us4-billion-us-ipo",
+        "values": [
+          35,
+          56,
+          56,
+          62,
+          62,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "privateYears": [
+          2016,
+          2017,
+          2018,
+          2019,
+          2020
+        ],
+        "note": "2016 acquisition-implied; 2017 funding carried in 2018; 2019 funding carried in 2020. Later observations not collected, not zero.",
+        "sources": [
+          "https://sg.finance.yahoo.com/news/uber-combine-china-business-didi-043000571.html",
+          "https://www.caixinglobal.com/2019-04-12/didis-valuation-hits-the-skids-101403542.html",
+          "https://www.scmp.com/business/article/3138683/chinese-ride-hailing-giant-didi-chuxing-plans-raise-us4-billion-us-ipo"
+        ]
+      }
+    ]
+  },
+  "llmSnapshot": {
+    "topN": 5,
+    "historyAggregateStatus": "monthly observed-price Top-5 aggregates computed separately in china-us-monthly-top-five.json; candidate omissions, carried prices and disclosed floors are retained, insufficient months remain null",
+    "unresolvedRankingGroups": ["CN"],
+    "scope": "Independently priced foundation-model developers, including specialized code models. Application-only firms, cloud/data platforms and world-model companies are not silently mixed into the LLM group.",
+    "companies": [
+      {
+        "name": "Anthropic",
+        "group": "US",
+        "value": 965,
+        "date": "2026-05-28",
+        "basis": "announced Series H post-money",
+        "source": "https://www.anthropic.com/news/series-h"
+      },
+      {
+        "name": "OpenAI",
+        "group": "US",
+        "value": 852,
+        "date": "2026-03-31",
+        "basis": "announced funding post-money; committed capital",
+        "source": "https://openai.com/index/accelerating-the-next-phase-ai/"
+      },
+      {
+        "name": "SSI",
+        "group": "US",
+        "value": 32,
+        "date": "2025-04-12",
+        "dateBasis": "report date of completed round",
+        "basis": "reported completed financing post-money; last priced round, not a new July 2026 valuation",
+        "source": "https://m.au.investing.com/news/stock-market-news/exclusivealphabet-nvidia-invest-in-openai-cofounder-sutskevers-ssi-source-says-3781978?ampMode=1",
+        "laterFunding": {
+          "date": "2026-07-27",
+          "valuation": null,
+          "basis": "strategic partnership announcement does not supply a replacement equity valuation",
+          "source": "https://investor.nvidia.com/news/press-release-details/2026/Ilya-Sutskevers-Safe-Superintelligence-Inc--and-NVIDIA-Announce-Long-Term-Strategic-Partnership/default.aspx"
+        }
+      },
+      {
+        "name": "Reflection AI",
+        "group": "US",
+        "value": 27.5,
+        "date": "2026-04-09",
+        "dateBasis": "funding date in Forge; other databases use later announcement dates",
+        "basis": "Forge incorporation-document estimated Series C post-money; not a live secondary quote",
+        "confidence": "third-party",
+        "source": "https://forgeglobal.com/reflection-ai_ipo/",
+        "corroboratingSource": "https://forgeglobal.com/insights/biggest-private-funding-rounds-q2-2026/"
+      },
+      {
+        "name": "Poolside",
+        "group": "US",
+        "value": 13,
+        "date": "2026-08-21",
+        "dateBasis": "Bloomberg report date",
+        "preMoneyUsd": 12,
+        "fundingAmountUsd": 1,
+        "licensePaymentUsd": 6,
+        "basis": "implied post-money: reported 12 billion pre-money plus 1 billion new equity, assuming no other adjustments; 6 billion licensing payment excluded from equity arithmetic",
+        "confidence": "derived",
+        "source": "https://finance.yahoo.com/technology/ai/articles/nvidia-pay-poolside-6-billion-181448803.html",
+        "corroboratingSource": "https://www.newcomer.co/p/sources-poolside-strikes-6-billion"
+      },
+      {
+        "name": "Thinking Machines Lab",
+        "group": "US",
+        "value": 12,
+        "date": "2025-07-15",
+        "basis": "completed seed financing post-money; higher September 2026 fundraising target excluded",
+        "source": "https://forgeglobal.com/thinking-machines-lab_ipo/",
+        "corroboratingSource": "https://www.axios.com/2026/07/15/mira-murati-thinking-machines-open-weight-model-inkling"
+      },
+      {
+        "name": "DeepSeek",
+        "group": "CN",
+        "value": 51.82,
+        "date": "2026-07-15",
+        "basis": "equity value implied by indirect fund holding; payment June 17, completion notified July 15; not a directly announced financing post-money",
+        "source": "https://finance.yahoo.com/technology/ai/articles/chinese-filing-implies-deepseek-valuation-145508150.html"
+      },
+      {
+        "name": "智谱",
+        "group": "CN",
+        "value": 48.47,
+        "date": "2026-09-18",
+        "basis": "public market cap snapshot",
+        "source": "https://companiesmarketcap.com/z-ai/marketcap/"
+      },
+      {
+        "name": "Kimi",
+        "group": "CN",
+        "value": 35,
+        "date": "2026-07-29",
+        "basis": "reported completed F round post-money",
+        "source": "https://finance.sina.com.cn/wm/2026-07-29/doc-iniknmic0051899.shtml"
+      },
+      {
+        "name": "MiniMax",
+        "group": "CN",
+        "value": 13.48,
+        "date": "2026-09-18",
+        "basis": "public market cap snapshot",
+        "source": "https://companiesmarketcap.com/minimax-group/marketcap/"
+      },
+      {
+        "name": "百川智能",
+        "group": "CN",
+        "valueCny": 20,
+        "date": "2024-07-25",
+        "basis": "36Kr source-reported post-A-round value of 20 billion CNY; company separately confirmed this as the next B-round opening valuation. Stale reported reference, not a verified 2026 funding price",
+        "confidence": "reported-reference",
+        "source": "https://www.sohu.com/a/795969281_114778",
+        "corroboratingSource": "https://www.cls.cn/detail/1743956"
+      }
+    ],
+    "unresolvedCandidates": [
+      {
+        "name": "阶跃星辰",
+        "group": "CN",
+        "value": null,
+        "date": "2026-02-27",
+        "basis": "Caijing reports planned tranches at 4 and 5-6 billion USD pre-money, plus a 10 billion IPO target. Later near-completion reports and listed investors do not establish one final post-money price; do not silently substitute Baichuan as a verified national fifth place",
+        "reportedPreMoneyUsd": [4, 5, 6],
+        "proposedIpoValueUsd": 10,
+        "source": "https://www.mycaijing.com/article/detail/564409",
+        "laterSource": "https://finance.eastmoney.com/a/202605083731345286.html",
+        "investorFiling": "https://paper.cnstock.com/html/2026-05/27/content_2222645.htm"
+      }
+    ],
+    "excluded": [
+      {
+        "name": "xAI",
+        "reason": "Joined SpaceX February 2, 2026; no longer separately counted as independent company",
+        "source": "https://x.ai/news/xai-joins-spacex"
+      }
+    ]
+  },
+  "llmPriceHistory": [
+    {
+      "name": "OpenAI",
+      "group": "US",
+      "events": [
+        {
+          "date": "2024-10-02",
+          "value": 157,
+          "basis": "post-money financing",
+          "source": "https://openai.com/index/scale-the-benefits-of-ai/",
+          "kind": "funding"
+        },
+        {
+          "date": "2025-10-02",
+          "value": 500,
+          "basis": "completed employee secondary transaction",
+          "source": "https://apnews.com/article/53dffc56355460a232439c76d1ccf22b",
+          "kind": "secondary"
+        },
+        {
+          "date": "2026-03-31",
+          "value": 852,
+          "basis": "post-money financing",
+          "source": "https://openai.com/index/accelerating-the-next-phase-ai/",
+          "kind": "funding"
+        }
+      ]
+    },
+    {
+      "name": "Anthropic",
+      "group": "US",
+      "events": [
+        {
+          "date": "2025-03-03",
+          "value": 61.5,
+          "basis": "Series E post-money",
+          "source": "https://www.anthropic.com/news/anthropic-raises-series-e-at-usd61-5b-post-money-valuation",
+          "kind": "funding"
+        },
+        {
+          "date": "2025-09-02",
+          "value": 183,
+          "basis": "Series F post-money",
+          "source": "https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation",
+          "kind": "funding"
+        },
+        {
+          "date": "2026-05-28",
+          "value": 965,
+          "basis": "Series H post-money",
+          "source": "https://www.anthropic.com/news/series-h",
+          "kind": "funding"
+        }
+      ]
+    },
+    {
+      "name": "Kimi",
+      "group": "CN",
+      "events": [
+        {
+          "date": "2024-08-05",
+          "value": 3.3,
+          "basis": "reported completed financing",
+          "source": "https://www.bloomberg.com/news/articles/2024-08-05/tencent-joins-300-million-financing-for-china-s-ai-unicorn",
+          "kind": "funding"
+        },
+        {
+          "date": "2025-12",
+          "value": 4.3,
+          "basis": "reported completed financing",
+          "source": "https://finance.eastmoney.com/a/202601083613170685.html",
+          "kind": "funding"
+        },
+        {
+          "date": "2026-07-29",
+          "value": 35,
+          "basis": "reported completed financing",
+          "source": "https://finance.sina.com.cn/wm/2026-07-29/doc-iniknmic0051899.shtml",
+          "kind": "funding"
+        }
+      ]
+    }
+  ],
+  "roboticsSnapshot": {
+    "topN": 5,
+    "aggregate": null,
+    "reason": "Five US and twelve Chinese robot/robot-policy companies have price observations. Several are disclosed floors, so exact Top-5 membership and means remain interval-censored. A Top-5 disclosed-price floor can be computed for each country, but their ratio is not an identified national valuation ratio.",
+    "scope": "Emerging robot makers and robot-foundation-model companies with separate equity pricing; excludes autonomous driving, conglomerate parent valuations and legacy Boston Dynamics acquisition pricing",
+    "companies": [
+      {
+        "name": "Figure",
+        "group": "US",
+        "value": 39,
+        "relation": "equal",
+        "date": "2025-09-16",
+        "basis": "Series C post-money; committed capital",
+        "source": "https://www.figure.ai/news/series-c"
+      },
+      {
+        "name": "Skild AI",
+        "group": "US",
+        "value": 14,
+        "relation": "greaterThan",
+        "date": "2026-01-14",
+        "basis": "Series C post-money",
+        "source": "https://www.skild.ai/blogs/series-c"
+      },
+      {
+        "name": "Physical Intelligence",
+        "group": "US",
+        "value": 11.19,
+        "relation": "equal",
+        "date": "2026-05-21",
+        "basis": "Forge estimated Series C post-money from company-submitted incorporation documents; not a company valuation announcement or a live secondary quote",
+        "confidence": "third-party",
+        "previousValue": 5.6,
+        "source": "https://forgeglobal.com/physical-intelligence_ipo/"
+      },
+      {
+        "name": "Apptronik",
+        "group": "US",
+        "value": 5.3,
+        "relation": "approximate",
+        "date": "2026-02-11",
+        "basis": "Reported Series A extension post-money; 520 million USD new capital, 935 million total across the extended Series A",
+        "source": "https://forgeglobal.com/insights/how-to-invest-in-apptronik-stock-pre-ipo/",
+        "fundingSource": "https://apptronik.com/news-collection/apptronik-closes-over-935-million-series-a",
+        "fundingAmountUsd": 0.52
+      },
+      {
+        "name": "Generalist",
+        "group": "US",
+        "value": 3,
+        "relation": "equal",
+        "date": "2026-08-25",
+        "basis": "reported completed financing extension",
+        "source": "https://techcrunch.com/2026/08/25/robotics-startup-generalist-reaches-3b-valuation-sources-say/"
+      },
+      {
+        "name": "宇树",
+        "group": "CN",
+        "valueCny": 208.3,
+        "relation": "equal",
+        "date": "2026-09-18",
+        "basis": "reported closing public market cap",
+        "source": "https://www.bjnews.com.cn/detail/1789744085129315.html"
+      },
+      {
+        "name": "小鹏机器人",
+        "group": "CN",
+        "value": 6.3,
+        "relation": "greaterThan",
+        "date": "2026-08-24",
+        "basis": "separately priced subsidiary funding, not XPeng parent market cap",
+        "source": "https://www.xiaopeng.com/news/company_news/5586.html"
+      },
+      {
+        "name": "优必选",
+        "group": "CN",
+        "value": 5.18,
+        "relation": "equal",
+        "date": "2026-09-18",
+        "basis": "public market cap snapshot",
+        "source": "https://companiesmarketcap.com/ubtech-robotics/marketcap/"
+      },
+      {
+        "name": "银河通用",
+        "group": "CN",
+        "value": 3,
+        "relation": "equal",
+        "date": "2025-12-19",
+        "basis": "Company release states 3 billion USD valuation; carried price, not a March 2026 revaluation",
+        "source": "https://www.prnasia.com/story/516737-1.shtml",
+        "laterFunding": {
+          "date": "2026-03-02",
+          "amountCny": 2.5,
+          "valuation": null,
+          "source": "https://finance.eastmoney.com/a/202603023657860253.html"
+        }
+      },
+      {
+        "name": "星海图",
+        "group": "CN",
+        "valueCny": 20,
+        "relation": "greaterThan",
+        "date": "2026-04-02",
+        "basis": "reported financing valuation floor; fourth/fifth rank unresolved",
+        "source": "https://www.eeo.com.cn/2026/0402/825766.shtml"
+      },
+      {
+        "name": "智平方",
+        "group": "CN",
+        "valueCny": 20,
+        "relation": "greaterThan",
+        "date": "2026-06-29",
+        "basis": "reported financing valuation floor; fourth/fifth rank unresolved",
+        "source": "https://static.nfnews.com/content/202606/29/c12573353.html"
+      },
+      {
+        "name": "自变量",
+        "group": "CN",
+        "valueCny": 20,
+        "relation": "greaterThan",
+        "date": "2026-06-29",
+        "basis": "reported financing valuation floor; fourth/fifth rank unresolved",
+        "source": "https://www.zaobao.com.sg/news/china/story20260629-9283745"
+      },
+      {
+        "name": "智元",
+        "group": "CN",
+        "valueCny": 20,
+        "relation": "greaterThan",
+        "date": "2026-07-24",
+        "dateBasis": "report date; underlying latest transaction date unspecified",
+        "basis": "Caixin reports current valuation above 20 billion CNY, distinct from an IPO target; May 2025 completed round valued at 15 billion CNY",
+        "source": "https://m.caixin.com/m/2026-07-24/102467796.html",
+        "previousPrice": { "date": "2025-05", "valueCny": 15, "relation": "equal" }
+      },
+      {
+        "name": "千寻智能",
+        "group": "CN",
+        "valueCny": 20,
+        "relation": "approximate",
+        "date": "2026-04-07",
+        "basis": "Nandu reporting describes valuation reaching 20 billion CNY following 1 billion CNY funding; not silently upgraded to a strict greater-than bound",
+        "source": "https://finance.eastmoney.com/a/202604073696350574.html",
+        "previousPrice": { "date": "2026-02", "valueCny": 10, "relation": "greaterThan" },
+        "laterFunding": {
+          "date": "2026-06-03",
+          "amountCny": 1.5,
+          "valuation": null,
+          "source": "https://www.stcn.com/article/detail/3940468.html"
+        }
+      },
+      {
+        "name": "逐际动力",
+        "group": "CN",
+        "valueCny": 15,
+        "relation": "equal",
+        "date": "2026-07-14",
+        "basis": "Company-announced completed Pre-IPO financing; post-money, not proposed listing valuation; nearly 200 million USD raised",
+        "source": "https://finance.sina.com.cn/roll/2026-07-14/doc-inihtrnk8604285.shtml"
+      },
+      {
+        "name": "众擎",
+        "group": "CN",
+        "valueCny": 10,
+        "relation": "greaterThan",
+        "date": "2026-04-09",
+        "basis": "Completed 200 million USD Series B; valuation above 10 billion CNY",
+        "source": "https://finance.eastmoney.com/a/202604093700084456.html",
+        "investorSource": "https://www.duoluntech.com/index.php/news/detail/335.html"
+      },
+      {
+        "name": "星动纪元",
+        "group": "CN",
+        "valueCny": 10,
+        "relation": "greaterThan",
+        "date": "2026-03-05",
+        "basis": "Completed 1 billion CNY strategic financing; valuation above 10 billion CNY; subsequent fundraises not treated as new price observations",
+        "source": "https://www.stcn.com/article/detail/3663685.html",
+        "laterFunding": {
+          "date": "2026-07-06",
+          "amountCny": 1,
+          "valuation": null,
+          "source": "https://finance.sina.com.cn/roll/2026-07-06/doc-inifwfpu1875055.shtml"
+        }
+      }
+    ],
+    "relatedWorldModels": [
+      {
+        "name": "World Labs",
+        "founder": "Fei-Fei Li",
+        "group": "US",
+        "date": "2026-02-18",
+        "fundingAmountUsd": 1,
+        "companyDisclosedValuation": null,
+        "source": "https://www.worldlabs.ai/blog/funding-2026",
+        "reportedEstimate": {
+          "value": 5.29,
+          "basis": "Forge incorporation-document estimate, not company-announced; profile also mixes London headquarters/Jiri Sveda into the Fei-Fei Li company, so identity metadata needs reconciliation before aggregate use",
+          "source": "https://forgeglobal.com/world-labs_stock/"
+        },
+        "scope": "Spatial/world models for robotics, simulation and broader 3D uses; adjacent comparison, not included in robot maker/policy Top-5"
+      },
+      {
+        "name": "AMI Labs",
+        "founder": "Yann LeCun and cofounders",
+        "group": "FR",
+        "headquarters": "Paris",
+        "date": "2026-03-10",
+        "fundingAmountUsd": 1.03,
+        "preMoneyUsd": 3.5,
+        "impliedPostMoneyUsd": 4.53,
+        "basis": "Investor release states 3.5 billion USD pre-money and 1.03 billion new capital; 4.53 billion post-money is arithmetic inference assuming all announced capital is primary equity, not a separately announced price",
+        "source": "https://www.cathaycapital.com/de/advanced-machine-intelligence-ami-is-enabling-the-next-ai-revolution-built-on-foundational-world-models/",
+        "headquartersSource": "https://www.lemonde.fr/en/economy/article/2026/03/10/yann-le-cun-raises-900-million-for-his-france-based-ai-start-up_6751277_19.html",
+        "scope": "World models; French company, not part of either US or China Top-5"
+      }
+    ],
+    "selectedPriceHistory": [
+      {
+        "name": "Physical Intelligence",
+        "source": "https://forgeglobal.com/physical-intelligence_ipo/",
+        "basis": "Forge incorporation-document post-money estimates, USD billions",
+        "events": [
+          { "date": "2024-11-04", "value": 2.4 },
+          { "date": "2025-11-20", "value": 5.6 },
+          { "date": "2026-05-21", "value": 11.19 }
+        ]
+      }
+    ],
+    "excludedTargets": [
+      {
+        "name": "智元",
+        "basis": "Exclude proposed IPO target only; completed round/current reported prices are included in companies",
+        "source": "https://companies.caixin.com/m/2026-07-24/102467799.html"
+      },
+      {
+        "name": "1X",
+        "basis": "10 billion USD fundraising target not verified closed"
+      },
+      {
+        "name": "Agility",
+        "basis": "SPAC 2.5 billion USD pre-money target is not a completed post-money price",
+        "source": "https://www.agilityrobotics.com/investors"
+      }
+    ]
+  },
+  "unitreePrices": {
+    "unit": "CNY billion",
+    "events": [
+      {
+        "date": "2026-08-19",
+        "label": "发行定价",
+        "value": 60.993,
+        "source": "https://stock.stockstar.com/notice/SN2026081800000862.shtml"
+      },
+      {
+        "date": "2026-08-19",
+        "label": "首日收盘",
+        "value": 341.8,
+        "source": "https://www.bjnews.com.cn/detail/1789744085129315.html"
+      },
+      {
+        "date": "2026-09-18",
+        "label": "9 月 18 日收盘",
+        "value": 208.3,
+        "source": "https://www.bjnews.com.cn/detail/1789744085129315.html"
+      }
+    ],
+    "note": "Do not substitute the 444.9 billion first-day opening value for the first-day close. Price changes do not identify changes in revenue or capabilities."
+  },
+  "computeArrivals": {
+    "source": "https://epoch.ai/data/ai_chip_trade/ai_chip_trade_by_country.csv",
+    "credit": "Epoch AI, Data on AI chip imports, CC BY, selected cumulative observations since 2022",
+    "retrievedOn": "2026-12-17",
+    "basis": "By destination including modeled domestic supply. Low and high are the outer 5th and 95th percentiles across alternative assumptions for H100 equivalents. Not GPU-hours.",
+    "observations": [
+      {"quarter":"2022 Q4","country":"US","chips":441313.5,"h100e":140967.1,"low":95849.4,"high":194178.5},
+      {"quarter":"2022 Q4","country":"CN","chips":79959.5,"h100e":25408.1,"low":6807.4,"high":35829.3},
+      {"quarter":"2023 Q4","country":"US","chips":1788104.4,"h100e":763917,"low":340239,"high":960754.4},
+      {"quarter":"2023 Q4","country":"CN","chips":319792.5,"h100e":198203.5,"low":157286.3,"high":297291.8},
+      {"quarter":"2024 Q4","country":"US","chips":5868888.1,"h100e":3363707.6,"low":2153209.8,"high":4365884.7},
+      {"quarter":"2024 Q4","country":"CN","chips":1952180.3,"h100e":746181.7,"low":581241.9,"high":1117445.6},
+      {"quarter":"2025 Q4","country":"US","chips":12135423.2,"h100e":11780607.8,"low":8468200.1,"high":14926813.8},
+      {"quarter":"2025 Q4","country":"CN","chips":3779413.9,"h100e":2037396,"low":1647568.5,"high":2830162.5},
+      {"quarter":"2026 Q2","country":"US","chips":15946743.6,"h100e":19350483.2,"low":13752870.7,"high":24482859.9},
+      {"quarter":"2026 Q2","country":"CN","chips":4593853.3,"h100e":2777741,"low":2086223.6,"high":4751495.1}
+    ]
+  },
+  "robotInstallations": {
+    "year": 2025,
+    "unit": "industrial robot installations",
+    "China": 354226,
+    "US": 38428,
+    "basis": "installation location, not vendor nationality or humanoid shipments",
+    "source": "https://ifr.org/img/worldrobotics/Executive_Summary_WR_2026_-_Industrial_Robots.pdf"
+  },
+  "fundingEvents": [
+    {
+      "company": "OpenAI",
+      "announcementDate": "2026-03-31",
+      "valuationUsdBillions": 852,
+      "type": "announced post-money financing valuation",
+      "capitalUsdBillions": 122,
+      "capitalBasis": "committed capital",
+      "source": "https://openai.com/index/accelerating-the-next-phase-ai/"
+    },
+    {
+      "company": "Anthropic",
+      "announcementDate": "2026-05-28",
+      "valuationUsdBillions": 965,
+      "type": "announced post-money financing valuation",
+      "capitalUsdBillions": 65,
+      "capitalBasis": "Series H; includes previously committed investments",
+      "source": "https://www.anthropic.com/news/series-h"
+    },
+    {
+      "company": "Kimi",
+      "announcementDate": "2026-07-29",
+      "valuationUsdBillions": 35,
+      "type": "media-reported post-money financing valuation",
+      "capitalUsdBillions": 3.5,
+      "capitalBasis": "more than 3.5; reported by Cailian Press, republished by Sina",
+      "source": "https://finance.sina.com.cn/wm/2026-07-29/doc-iniknmic0051899.shtml"
+    }
+  ],
+  "robotBenchmarks": [
+    {
+      "study": "Robocurve",
+      "date": "2026-09-04",
+      "source": "https://openai.robocurve.org/gpt-6-astra/",
+      "environment": "physical I2RT YAM arms",
+      "models": [
+        "GPT-6 Astra",
+        "Claude Fable 5.1"
+      ],
+      "tasks": [
+        {
+          "name": "方块放入碗中",
+          "successes": [
+            19,
+            8
+          ],
+          "trials": [
+            20,
+            20
+          ]
+        },
+        {
+          "name": "拼图片嵌入凹槽",
+          "successes": [
+            2,
+            2
+          ],
+          "trials": [
+            20,
+            20
+          ]
+        }
+      ],
+      "limitations": "Bowl uses different rigs; model runs not interleaved; grading not blind. Not an OpenAI announcement."
+    },
+    {
+      "study": "Pantograph",
+      "date": "2026-09",
+      "source": "https://pantograph.com/journal/vlm-harness",
+      "environment": "physical Pandroid robots",
+      "models": [
+        "GPT-6 Astra",
+        "Claude Fable 5.1"
+      ],
+      "taskCount": 8,
+      "trialsPerModelPerTask": 10,
+      "trialsPerModel": [
+        80,
+        80
+      ],
+      "reportedSuccessPercent": [
+        36,
+        15
+      ],
+      "rateBasis": "Rounded percentages reported by authors; raw success counts not inferred",
+      "conditions": "Low effort; 20 minutes or 96 turns; randomized interleaving across six robots; blinded grading"
+    },
+    {
+      "study": "GPT 6 Astra as an Embodied Policy",
+      "source": "https://huggingface.co/datasets/YuMoool/astra-robodojo-rollouts",
+      "code": "https://github.com/anonymous-report-421/GPT-as-Policy",
+      "environment": "RoboDojo simulation",
+      "methods": [
+        "pi0.5 + GPT-6 Astra",
+        "GPT-6 Astra direct"
+      ],
+      "successes": [
+        24,
+        13
+      ],
+      "trials": [
+        50,
+        50
+      ],
+      "adjudicatedTimeoutFailures": [
+        0,
+        2
+      ],
+      "scope": "Ten selected tasks, five paired cases per task; selected final records omit discarded retries; decision and token budgets not matched; not full-benchmark rankings"
+    }
+  ],
+  "robotTrials": {
+    "model": "GPT-6 Astra",
+    "paper": "In-Context Robot Learning with VLM Agents",
+    "source": "https://arxiv.org/html/2609.19138v1#S4.T1",
+    "date": "2026-09-16",
+    "contextConditions": [
+      "无示范",
+      "机器人视频",
+      "视频与动作记录"
+    ],
+    "timeBasis": "Mean minutes over all trials, including failures; not successful-trial cycle time",
+    "tasks": [
+      {
+        "name": "拧开瓶盖",
+        "successes": [
+          0,
+          2,
+          3
+        ],
+        "trials": [
+          3,
+          3,
+          3
+        ],
+        "minutes": [
+          16.1,
+          15.2,
+          17.9
+        ]
+      },
+      {
+        "name": "拔出并插回插头",
+        "successes": [
+          0,
+          0,
+          2
+        ],
+        "trials": [
+          3,
+          3,
+          3
+        ],
+        "minutes": [
+          5.3,
+          7.9,
+          10.8
+        ]
+      }
+    ]
+  }
+}
