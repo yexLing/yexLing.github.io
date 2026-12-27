@@ -1,8 +1,8 @@
 ---
 import Base from '../layouts/Base.astro';
 import { ExternalLink } from '@lucide/astro';
+import { email } from '../data/contact';
 
-const supportEmail = 'xuluthebest@gmail.com';
 const storeUrl = 'https://apps.apple.com/cn/app/pinaday/id6787316996?l=en-GB&mt=12';
 const storeLabel = 'Download on the Mac App Store';
 const title = 'Pinaday · One note for every day';
@@ -117,7 +117,7 @@ const features = [
     </div>
     <div class="detail-panel">
       <h2>Support</h2>
-      <p>Questions, bug reports, and feature ideas are welcome at <a href={`mailto:${supportEmail}`}>{supportEmail}</a>.</p>
+      <p>Questions, bug reports, and feature ideas are welcome at <a href={`mailto:${email}`}>{email}</a>.</p>
       <p><a href="/pinaday/support">Open support page</a> · <a href="/pinaday/privacy">Read privacy policy</a></p>
     </div>
   </section>

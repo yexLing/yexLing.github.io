@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import { email } from '../data/contact';
 import { t, tHtml } from '../i18n/ui';
 
 const locale = (Astro.currentLocale ?? 'en') as 'en' | 'zh';
@@ -14,6 +15,6 @@ const lBase = locale === 'zh' ? '/zh' : '';
   </section>
   <section class="prose">
     <p set:html={tHtml(locale, 'about.intro', { blog: `${lBase}${base}blog`, products: `${lBase}${base}products`, news: `${lBase}${base}news` })} />
-    <p set:html={tHtml(locale, 'about.chat')} />
+    <p set:html={tHtml(locale, 'about.chat', { email })} />
   </section>
 </Base>

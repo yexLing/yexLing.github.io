@@ -133,8 +133,8 @@ const ui = {
     zh: '欢迎。本站收录了我的<a href="{blog}">博客</a>、<a href="{products}">产品</a>和<a href="{news}">近期随笔</a>。',
   },
   'about.chat': {
-    en: 'Want to chat? I\'m happy to talk about anything on this site — reach me at <a href="mailto:xuluthebest@gmail.com">xuluthebest@gmail.com</a>.',
-    zh: '想聊聊？欢迎就本站的任何内容与我交流：<a href="mailto:xuluthebest@gmail.com">xuluthebest@gmail.com</a>。',
+    en: 'Want to chat? I\'m happy to talk about anything on this site — reach me at <a href="mailto:{email}">{email}</a>.',
+    zh: '想聊聊？欢迎就本站的任何内容与我交流：<a href="mailto:{email}">{email}</a>。',
   },
 
   // ── Blog page ──

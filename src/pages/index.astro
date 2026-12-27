@@ -1,5 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
+import { email } from '../data/contact';
 import Base from '../layouts/Base.astro';
 import { t, tHtml, formatDate } from '../i18n/ui';
 
@@ -57,7 +58,7 @@ const products = locale === 'zh'
     <p class="lede">{t(locale, 'hero.lede')}</p>
     <div class="socials">
       <a href="https://github.com/yexLing" target="_blank" rel="noopener">GitHub</a>
-      <a href="mailto:xuluthebest@gmail.com">Email</a>
+      <a href={`mailto:${email}`}>Email</a>
       <a href={`${lBase}${base}about`}>{t(locale, 'nav.about')}</a>
     </div>
   </section>
